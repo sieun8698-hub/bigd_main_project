@@ -3,4 +3,6 @@ python-dotenv
 pandas
 matplotlib
 holidays>=0.50
+streamlit
 libsql-client
+python m streamlit run dashboard.py
